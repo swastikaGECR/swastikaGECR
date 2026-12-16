@@ -47,6 +47,7 @@ My work centres on teaching thermal and fluid sciences, supporting the departmen
 1. **A. Giri, S. Patel** (2018). *Buoyancy Induced Convection From Biheaters in a Cavity: A Numerical Study.* **Journal of Heat Transfer (ASME)**, 140(10), 102501. [doi:10.1115/1.4040140](https://doi.org/10.1115/1.4040140)
 2. R. S. Powar, A. S. Yadav, Ch. S. Ramakrishna, **S. Patel**, M. Mohan, S. G. Sakharwade, M. Choubey, A. K. Ansu, A. Sharma (2022). *Algae: A Potential Feedstock for Third Generation Biofuel.* **Materials Today: Proceedings**, 63, A27–A33. [doi:10.1016/j.matpr.2022.07.161](https://doi.org/10.1016/j.matpr.2022.07.161)
 3. I. Dhruw, V. Bareth, R. Sahu, **S. Patel** (2024). *Analysis of Semi Elliptical Multi Leaf Spring Using ANSYS.* **International Journal of Scientific Research in Engineering and Management (IJSREM)**, 8(9). [doi:10.55041/IJSREM37303](https://doi.org/10.55041/IJSREM37303)
+4. R. Sahu, **S. Patel**, P. K. Sahu, G. Verma, S. K. Patel (2024). *Tube Pod Interdependency for Hyperloop Optimal Aerodynamic Design.* **International Research Journal of Engineering and Technology (IRJET)**, 11(9), Sep 2024.
 
 📈 Google Scholar: **[profile](https://scholar.google.com/citations?user=9zlrpwgAAAAJ)**
 
