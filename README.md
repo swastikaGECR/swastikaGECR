@@ -9,6 +9,7 @@
 
 <a href="https://scholar.google.com/citations?user=9zlrpwgAAAAJ"><img src="https://img.shields.io/badge/Google_Scholar-Profile-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar"></a>
 <a href="https://doi.org/10.1115/1.4040140"><img src="https://img.shields.io/badge/ASME-Journal_of_Heat_Transfer-00529B?style=for-the-badge" alt="ASME JHT"></a>
+<a href="https://orcid.org/0000-0002-7131-7668"><img src="https://img.shields.io/badge/ORCID-0000--0002--7131--7668-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID"></a>
 <img src="https://img.shields.io/badge/NPTEL-Star_%26_Domain_Scholar-F39C12?style=for-the-badge" alt="NPTEL Star">
 
 </div>
@@ -25,6 +26,7 @@ Assistant Professor in the Department of Mechanical Engineering at **Government 
 | 📋 **Key responsibility** | Departmental NBA Coordinator |
 | 🎓 **Qualification** | M.Tech., Thermo Fluid Engineering, NERIST — **Gold Medalist** |
 | 🔬 **Research areas** | Heat transfer, natural convection, CFD, optimisation |
+| 🆔 **ORCID** | [0000-0002-7131-7668](https://orcid.org/0000-0002-7131-7668) |
 | ⭐ **Recognition** | NPTEL Star & Domain Scholar · INSPIRE-MANAK Reviewer (DST) |
 
 ---
