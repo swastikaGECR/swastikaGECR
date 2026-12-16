@@ -69,10 +69,11 @@ Assistant Professor in the Department of Mechanical Engineering at **Government 
 
 ## Publications
 
-1. **A. Giri, S. Patel** (2018). Buoyancy Induced Convection From Biheaters in a Cavity: A Numerical Study. ***Journal of Heat Transfer (ASME)***, 140(10), 102501. [DOI: 10.1115/1.4040140](https://doi.org/10.1115/1.4040140)
-2. R. S. Powar, A. S. Yadav, Ch. S. Ramakrishna, **S. Patel**, M. Mohan, S. G. Sakharwade, M. Choubey, A. K. Ansu, A. Sharma (2022). Algae: A Potential Feedstock for Third Generation Biofuel. ***Materials Today: Proceedings***, 63, A27–A33. [DOI: 10.1016/j.matpr.2022.07.161](https://doi.org/10.1016/j.matpr.2022.07.161)
-3. R. Sahu, **S. Patel**, P. K. Sahu, G. Verma, S. K. Patel (2024). Tube Pod Interdependency for Hyperloop Optimal Aerodynamic Design. ***International Research Journal of Engineering and Technology (IRJET)***, 11(9).
-4. I. Dhruw, V. Bareth, R. Sahu, **S. Patel** (2024). Analysis of Semi-Elliptical Multi-Leaf Spring Using ANSYS. ***International Journal of Scientific Research in Engineering and Management (IJSREM)***, 8(9). [DOI: 10.55041/IJSREM37303](https://doi.org/10.55041/IJSREM37303)
+1. P. Baghel, S. Gahukar, P. Pohekar, G. K. Gupta, R. Sahu, **S. Patel** (2025). A Comparative Study of the Schooling Education System with Adaptation of Emerging Technologies. In ***Signal Processing, Telecommunication and Embedded Systems: Automation and Sustainability Applications*** (Proc. International Conference on Microelectronics, Electromagnetics and Telecommunication), Springer, pp. 273–286. [DOI: 10.1007/978-981-96-7253-0_23](https://doi.org/10.1007/978-981-96-7253-0_23)
+2. R. Sahu, **S. Patel**, P. K. Sahu, G. Verma, S. K. Patel (2024). Tube Pod Interdependency for Hyperloop Optimal Aerodynamic Design. ***International Research Journal of Engineering and Technology (IRJET)***, 11(9).
+3. I. Dhruw, V. Bareth, R. Sahu, **S. Patel** (2024). Analysis of Semi-Elliptical Multi-Leaf Spring Using ANSYS. ***International Journal of Scientific Research in Engineering and Management (IJSREM)***, 8(9). [DOI: 10.55041/IJSREM37303](https://doi.org/10.55041/IJSREM37303)
+4. R. S. Powar, A. S. Yadav, Ch. S. Ramakrishna, **S. Patel**, M. Mohan, S. G. Sakharwade, M. Choubey, A. K. Ansu, A. Sharma (2022). Algae: A Potential Feedstock for Third Generation Biofuel. ***Materials Today: Proceedings***, 63, A27–A33. [DOI: 10.1016/j.matpr.2022.07.161](https://doi.org/10.1016/j.matpr.2022.07.161)
+5. **A. Giri, S. Patel** (2018). Buoyancy Induced Convection From Biheaters in a Cavity: A Numerical Study. ***Journal of Heat Transfer (ASME)***, 140(10), 102501. [DOI: 10.1115/1.4040140](https://doi.org/10.1115/1.4040140)
 
 ---
 
